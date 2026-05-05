@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Prep | CareerHub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .prep-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .prep-card {
+            padding: 2.5rem;
+            text-align: left;
+        }
+        .prep-card i {
+            font-size: 3rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1.5rem;
+        }
+        .prep-list {
+            list-style: none;
+            margin-top: 1.5rem;
+        }
+        .prep-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid var(--glass-border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .prep-list li:last-child { border-bottom: none; }
+        .prep-list a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+        .prep-list a:hover { color: var(--primary); }
+        .badge {
+            font-size: 0.7rem;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            background: rgba(255,255,255,0.1);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">CareerHub</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html">Job Portal</a></li>
+            <li><a href="prepare.html" class="active">Preparation</a></li>
+            <li><a href="dsa.html">DSA Sheets</a></li>
+            <li><a href="companies.html">Companies</a></li>
+        </ul>
+    </nav>
+
+    <main style="padding: 4rem 5%;">
+        <div class="section-title">
+            <h1>Interview Preparation</h1>
+            <p>Master every round with our comprehensive study guides and practice sets.</p>
+        </div>
+
+        <div class="prep-grid">
+            <!-- Aptitude -->
+            <div class="prep-card glass">
+                <i class="fas fa-calculator"></i>
+                <h3>Aptitude & Reasoning</h3>
+                <p>Quantitative, Logical, and Verbal skills for the first screening round.</p>
+                <ul class="prep-list">
+                    <li><a href="#">Numbers & Percentages</a> <span class="badge">Notes</span></li>
+                    <li><a href="#">Time, Speed & Distance</a> <span class="badge">Practice</span></li>
+                    <li><a href="#">Data Interpretation</a> <span class="badge">Quiz</span></li>
+                    <li><a href="#">Syllogisms & Logic</a> <span class="badge">Theory</span></li>
+                </ul>
+                <a href="#" class="btn btn-outline" style="display: block; text-align: center; margin-top: 1.5rem;">Explore All</a>
+            </div>
+
+            <!-- DSA -->
+            <div class="prep-card glass">
+                <i class="fas fa-microchip"></i>
+                <h3>Technical Core</h3>
+                <p>Deep dive into CS fundamentals and coding concepts.</p>
+                <ul class="prep-list">
+                    <li><a href="#">Operating Systems</a> <span class="badge">Most Asked</span></li>
+                    <li><a href="#">DBMS & SQL Queries</a> <span class="badge">Notes</span></li>
+                    <li><a href="#">Computer Networks</a> <span class="badge">Cheat Sheet</span></li>
+                    <li><a href="#">System Design (LLD/HLD)</a> <span class="badge">Premium</span></li>
+                </ul>
+                <a href="dsa.html" class="btn btn-outline" style="display: block; text-align: center; margin-top: 1.5rem;">DSA Sheets</a>
+            </div>
+
+            <!-- HR Round -->
+            <div class="prep-card glass">
+                <i class="fas fa-user-tie"></i>
+                <h3>HR & Soft Skills</h3>
+                <p>Learn to tackle behavioral questions and communicate effectively.</p>
+                <ul class="prep-list">
+                    <li><a href="#">Common HR Questions</a> <span class="badge">Video</span></li>
+                    <li><a href="#">STAR Method Guide</a> <span class="badge">Guide</span></li>
+                    <li><a href="#">Salary Negotiation</a> <span class="badge">Tips</span></li>
+                    <li><a href="#">Resume Building</a> <span class="badge">Templates</span></li>
+                </ul>
+                <a href="#" class="btn btn-outline" style="display: block; text-align: center; margin-top: 1.5rem;">Ace the HR</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

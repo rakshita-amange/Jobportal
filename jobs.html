@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Portal | CareerHub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .filter-bar {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+        .search-input {
+            flex: 1;
+            padding: 0.8rem 1.5rem;
+            border-radius: 12px;
+            background: var(--bg-card);
+            border: 1px solid var(--glass-border);
+            color: white;
+            min-width: 250px;
+        }
+        .job-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .job-info h3 { margin-bottom: 0.25rem; }
+        .job-meta {
+            display: flex;
+            gap: 1.5rem;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+        }
+        .job-meta span { display: flex; align-items: center; gap: 0.4rem; }
+        .tag {
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            background: rgba(99, 102, 241, 0.1);
+            color: var(--primary);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">CareerHub</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html" class="active">Job Portal</a></li>
+            <li><a href="prepare.html">Preparation</a></li>
+            <li><a href="dsa.html">DSA Sheets</a></li>
+            <li><a href="companies.html">Companies</a></li>
+        </ul>
+        <div class="cta-group">
+            <a href="#" class="btn btn-primary">Post a Job</a>
+        </div>
+    </nav>
+
+    <main style="padding: 2rem 5%;">
+        <header class="section-title" style="text-align: left;">
+            <h1>Discover Opportunities</h1>
+            <p>Find your next challenge in the world's leading companies.</p>
+        </header>
+
+        <div class="filter-bar">
+            <input type="text" class="search-input" placeholder="Search roles, companies, or keywords...">
+            <select class="search-input" style="flex: 0;">
+                <option>All Categories</option>
+                <option>Engineering</option>
+                <option>Design</option>
+                <option>Product</option>
+                <option>Marketing</option>
+            </select>
+            <button class="btn btn-primary">Search</button>
+        </div>
+
+        <div id="job-listings">
+            <!-- Job Card 1 -->
+            <div class="job-card glass">
+                <div class="job-info">
+                    <span class="tag">New</span>
+                    <h3>Senior Software Engineer</h3>
+                    <p>Google • Mountain View, CA</p>
+                    <div class="job-meta">
+                        <span><i class="fas fa-clock"></i> Full-time</span>
+                        <span><i class="fas fa-dollar-sign"></i> $180k - $250k</span>
+                        <span><i class="fas fa-calendar-alt"></i> Posted 2d ago</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary">Apply Now</button>
+            </div>
+
+            <!-- Job Card 2 -->
+            <div class="job-card glass">
+                <div class="job-info">
+                    <h3>Frontend Developer (React)</h3>
+                    <p>Meta • Remote, US</p>
+                    <div class="job-meta">
+                        <span><i class="fas fa-clock"></i> Contract</span>
+                        <span><i class="fas fa-dollar-sign"></i> $120k - $160k</span>
+                        <span><i class="fas fa-calendar-alt"></i> Posted 5d ago</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary">Apply Now</button>
+            </div>
+
+            <!-- Job Card 3 -->
+            <div class="job-card glass">
+                <div class="job-info">
+                    <span class="tag">Remote</span>
+                    <h3>Product Designer</h3>
+                    <p>Airbnb • San Francisco, CA</p>
+                    <div class="job-meta">
+                        <span><i class="fas fa-clock"></i> Full-time</span>
+                        <span><i class="fas fa-dollar-sign"></i> $140k - $190k</span>
+                        <span><i class="fas fa-calendar-alt"></i> Posted 1w ago</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary">Apply Now</button>
+            </div>
+
+             <!-- Job Card 4 -->
+             <div class="job-card glass">
+                <div class="job-info">
+                    <h3>Data Scientist</h3>
+                    <p>Netflix • Los Gatos, CA</p>
+                    <div class="job-meta">
+                        <span><i class="fas fa-clock"></i> Full-time</span>
+                        <span><i class="fas fa-dollar-sign"></i> $200k+</span>
+                        <span><i class="fas fa-calendar-alt"></i> Posted 3d ago</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary">Apply Now</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerHub | Job Portal & Preparation</title>
+    <meta name="description" content="The ultimate destination for job seekers and students preparing for technical interviews, DSA, and company-specific hiring processes.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">CareerHub</a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="jobs.html">Job Portal</a></li>
+            <li><a href="prepare.html">Preparation</a></li>
+            <li><a href="dsa.html">DSA Sheets</a></li>
+            <li><a href="companies.html">Companies</a></li>
+        </ul>
+        <div class="cta-group">
+            <a href="#" class="btn btn-outline">Login</a>
+            <a href="#" class="btn btn-primary">Join Now</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero fade-in">
+            <h1>Master Your Career Journey with <span style="color: var(--primary);">CareerHub</span></h1>
+            <p>One-stop solution for job discovery, technical preparation, and company-specific insights. Land your dream job with our curated resources.</p>
+            <div class="cta-group">
+                <a href="jobs.html" class="btn btn-primary">Browse Jobs</a>
+                <a href="prepare.html" class="btn btn-outline">Start Preparation</a>
+            </div>
+        </section>
+
+        <section id="features">
+            <div class="section-title">
+                <h2>Comprehensive Ecosystem</h2>
+                <p>Everything you need from learning to earning.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card glass" onclick="location.href='jobs.html'">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Job Portal</h3>
+                    <p>Access thousands of job openings from top tech companies. Filter by role, location, and salary.</p>
+                </div>
+                <div class="card glass" onclick="location.href='prepare.html'">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Interview Prep</h3>
+                    <p>Master Aptitude, Technical, and HR rounds with curated notes and practice problems.</p>
+                </div>
+                <div class="card glass" onclick="location.href='dsa.html'">
+                    <i class="fas fa-code"></i>
+                    <h3>DSA Masterclass</h3>
+                    <p>Topic-wise DSA sheets with detailed explanations and practice links to LeetCode and GFG.</p>
+                </div>
+                <div class="card glass" onclick="location.href='companies.html'">
+                    <i class="fas fa-building"></i>
+                    <h3>Company Insights</h3>
+                    <p>Deep dive into hiring processes, exam patterns, and syllabus for MAANG and Tier-1 companies.</p>
+                </div>
+                <div class="card glass">
+                    <i class="fas fa-notes-medical"></i>
+                    <h3>Smart Notes</h3>
+                    <p>Hand-crafted notes for CS fundamentals like OS, DBMS, and Computer Networks.</p>
+                </div>
+                <div class="card glass">
+                    <i class="fas fa-users"></i>
+                    <h3>Community</h3>
+                    <p>Connect with peers, share interview experiences, and get expert guidance.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 4rem 5%; text-align: center; border-top: 1px solid var(--glass-border); margin-top: 4rem;">
+        <p>&copy; 2026 CareerHub. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

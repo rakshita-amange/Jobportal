@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Topic-wise Sheets | CareerHub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .topic-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .topic-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .topic-header:hover { background: rgba(255,255,255,0.05); }
+        .topic-content {
+            display: none;
+            padding: 1rem 2rem 2rem;
+            border-top: 1px solid var(--glass-border);
+        }
+        .topic-content.active { display: block; }
+        .problem-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+        .problem-table th, .problem-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .problem-table th { color: var(--text-muted); font-weight: 500; }
+        .difficulty {
+            font-size: 0.75rem;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+        }
+        .easy { color: #10b981; background: rgba(16, 185, 129, 0.1); }
+        .medium { color: #f59e0b; background: rgba(245, 158, 11, 0.1); }
+        .hard { color: #ef4444; background: rgba(239, 68, 68, 0.1); }
+        
+        .progress-bar {
+            height: 4px;
+            width: 100px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+        .progress-fill {
+            height: 100%;
+            background: var(--primary);
+            width: 0%;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">CareerHub</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html">Job Portal</a></li>
+            <li><a href="prepare.html">Preparation</a></li>
+            <li><a href="dsa.html" class="active">DSA Sheets</a></li>
+            <li><a href="companies.html">Companies</a></li>
+        </ul>
+    </nav>
+
+    <main style="padding: 4rem 5%;">
+        <div class="section-title">
+            <h1>DSA Ultimate Sheet</h1>
+            <p>Topic-wise curated list of problems to master Data Structures and Algorithms.</p>
+        </div>
+
+        <div class="topic-container">
+            <!-- Arrays -->
+            <div class="glass" style="margin-bottom: 1.5rem;">
+                <div class="topic-header" onclick="toggleTopic('arrays')">
+                    <div style="display: flex; align-items: center; gap: 1.5rem;">
+                        <i class="fas fa-layer-group" style="font-size: 1.5rem; margin-bottom: 0;"></i>
+                        <div>
+                            <h3 style="margin-bottom: 0.25rem;">Arrays & Hashing</h3>
+                            <p style="font-size: 0.8rem; color: var(--text-muted);">25 Problems • Basics to Advanced</p>
+                        </div>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 40%;"></div></div>
+                </div>
+                <div id="arrays" class="topic-content">
+                    <table class="problem-table">
+                        <thead>
+                            <tr>
+                                <th>Status</th>
+                                <th>Problem</th>
+                                <th>Difficulty</th>
+                                <th>Solution</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><input type="checkbox" checked></td>
+                                <td>Two Sum</td>
+                                <td><span class="difficulty easy">Easy</span></td>
+                                <td><a href="#" style="color: var(--primary);">View</a></td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>Longest Consecutive Sequence</td>
+                                <td><span class="difficulty medium">Medium</span></td>
+                                <td><a href="#" style="color: var(--primary);">View</a></td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>Trapping Rain Water</td>
+                                <td><span class="difficulty hard">Hard</span></td>
+                                <td><a href="#" style="color: var(--primary);">View</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Linked List -->
+            <div class="glass" style="margin-bottom: 1.5rem;">
+                <div class="topic-header" onclick="toggleTopic('linkedlist')">
+                    <div style="display: flex; align-items: center; gap: 1.5rem;">
+                        <i class="fas fa-link" style="font-size: 1.5rem; margin-bottom: 0;"></i>
+                        <div>
+                            <h3 style="margin-bottom: 0.25rem;">Linked List</h3>
+                            <p style="font-size: 0.8rem; color: var(--text-muted);">15 Problems • Essential Patterns</p>
+                        </div>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 10%;"></div></div>
+                </div>
+                <div id="linkedlist" class="topic-content">
+                    <p style="color: var(--text-muted); text-align: center; padding: 2rem;">Loading problem set...</p>
+                </div>
+            </div>
+
+            <!-- Dynamic Programming -->
+            <div class="glass" style="margin-bottom: 1.5rem;">
+                <div class="topic-header" onclick="toggleTopic('dp')">
+                    <div style="display: flex; align-items: center; gap: 1.5rem;">
+                        <i class="fas fa-project-diagram" style="font-size: 1.5rem; margin-bottom: 0;"></i>
+                        <div>
+                            <h3 style="margin-bottom: 0.25rem;">Dynamic Programming</h3>
+                            <p style="font-size: 0.8rem; color: var(--text-muted);">40 Problems • Top Interview Questions</p>
+                        </div>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                </div>
+                <div id="dp" class="topic-content">
+                    <p style="color: var(--text-muted); text-align: center; padding: 2rem;">Loading problem set...</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function toggleTopic(id) {
+            const content = document.getElementById(id);
+            content.classList.toggle('active');
+        }
+    </script>
+    <script src="app.js"></script>
+</body>
+</html>

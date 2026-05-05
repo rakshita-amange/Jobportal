@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Insights | CareerHub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .company-header {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            padding: 2rem;
+        }
+        .company-logo {
+            width: 80px;
+            height: 80px;
+            background: white;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: #333;
+        }
+        .process-step {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        .step-number {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            flex-shrink: 0;
+            z-index: 2;
+        }
+        .process-step::after {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 40px;
+            bottom: -20px;
+            width: 2px;
+            background: var(--glass-border);
+            z-index: 1;
+        }
+        .process-step:last-child::after { display: none; }
+        .step-card {
+            padding: 1.5rem;
+            flex: 1;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .info-item h4 { color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase; margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">CareerHub</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html">Job Portal</a></li>
+            <li><a href="prepare.html">Preparation</a></li>
+            <li><a href="dsa.html">DSA Sheets</a></li>
+            <li><a href="companies.html" class="active">Companies</a></li>
+        </ul>
+    </nav>
+
+    <main style="padding: 4rem 5%;">
+        <div class="section-title">
+            <h1>Company Insights</h1>
+            <p>Know exactly what top recruiters are looking for.</p>
+        </div>
+
+        <div class="glass" style="padding: 2rem; margin-bottom: 3rem;">
+            <div class="company-header">
+                <div class="company-logo"><i class="fab fa-google"></i></div>
+                <div>
+                    <h2>Google</h2>
+                    <p>Software Engineering Role</p>
+                </div>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <h4>Eligibility</h4>
+                    <p>BE/B.Tech/ME/M.Tech (CS/IT/Circuit Branches)</p>
+                    <p>7.0+ CGPA preferred</p>
+                </div>
+                <div class="info-item">
+                    <h4>Exam Pattern</h4>
+                    <p>3 Coding Questions (DSA)</p>
+                    <p>90 Minutes Duration</p>
+                </div>
+                <div class="info-item">
+                    <h4>Syllabus</h4>
+                    <p>Graphs, DP, Segment Trees, System Design</p>
+                </div>
+                <div class="info-item">
+                    <h4>Difficulty</h4>
+                    <p style="color: #ef4444;">Hard (Conceptual)</p>
+                </div>
+            </div>
+
+            <h3 style="margin: 3rem 0 1.5rem;">Hiring Process</h3>
+            
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <div class="step-card glass">
+                    <h4>Online Assessment</h4>
+                    <p>Focuses on advanced DSA and problem-solving speed. Usually hosted on Google's own platform.</p>
+                </div>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">2</div>
+                <div class="step-card glass">
+                    <h4>Technical Interviews (3-4 Rounds)</h4>
+                    <p>In-depth coding rounds. Expect questions on space-time complexity and alternative solutions.</p>
+                </div>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <div class="step-card glass">
+                    <h4>Googlyness Round</h4>
+                    <p>Behavioral round to check cultural fit and leadership skills.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Add more companies here -->
+        <div class="grid-3">
+             <div class="card glass">
+                <i class="fab fa-amazon"></i>
+                <h3>Amazon</h3>
+                <p>Focus on Leadership Principles and SDE Core concepts.</p>
+                <a href="#" style="color: var(--primary); font-size: 0.9rem;">Read More &rarr;</a>
+             </div>
+             <div class="card glass">
+                <i class="fab fa-microsoft"></i>
+                <h3>Microsoft</h3>
+                <p>Heavy emphasis on OS, DBMS, and Logic building.</p>
+                <a href="#" style="color: var(--primary); font-size: 0.9rem;">Read More &rarr;</a>
+             </div>
+             <div class="card glass">
+                <i class="fab fa-apple"></i>
+                <h3>Apple</h3>
+                <p>Hardware-Software integration and optimized algorithms.</p>
+                <a href="#" style="color: var(--primary); font-size: 0.9rem;">Read More &rarr;</a>
+             </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
